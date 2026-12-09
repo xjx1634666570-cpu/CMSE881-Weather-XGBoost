@@ -1,0 +1,9 @@
+streamlit>=1.40,<2
+requests>=2.31,<3
+pandas>=2.2,<3
+numpy>=1.26,<3
+xgboost>=2.1,<4
+scikit-learn>=1.4,<2
+pyarrow>=17
+country-state-city
+tzdata

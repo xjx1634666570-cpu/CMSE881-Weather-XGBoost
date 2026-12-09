@@ -1,0 +1,31 @@
+# Python / IDE
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local credentials
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Large raw datasets and generated caches
+/central_west.csv
+/north.csv
+/northeast.csv
+/south.csv
+/southeast.csv
+/data/
+/USdata/
+*.parquet
+/processed/*
+!/processed/README.md
+
+# Temporary model files (the final rain_xgboost_30.json is intentionally trackable)
+*.tmp
